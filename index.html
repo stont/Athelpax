@@ -1,14 +1,120 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hello World</title>
-  <link href='/style.css' rel='stylesheet'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Athelpax | Custom Fashion House</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/image/logo.png">
+
+    <!-- Open Graph Meta Tags for social sharing -->
+    <meta property="og:title" content="Athelpax - Custom Fashion for Men and Women">
+    <meta property="og:description" content="Discover unique, custom-made traditional and formal wear. Quality craftsmanship and personalized service.">
+    <meta property="og:image" content="https://athelpax.web.app/assets/image/logo.png">
+    <meta property="og:url" content="https://athelpax.web.app">
+    <meta property="og:type" content="website">
+
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- Firebase SDK -->
+    <script src="/firebase-app.js"></script>
+    <script src="/firebase-auth.js"></script>
+    <script src="/firebase-firestore.js"></script>
+    <script src="/firebase-storage.js"></script>
+
 </head>
 <body>
-  <h1>Hello, world!</h1>
-  <button onclick="console.log('hello');">Press me</button>
-  <script defer type="text/javascript" src="/main.js"></script>
+    <site-header></site-header>
+
+    <main>
+        <!-- Hero Slider Section -->
+        <section class="hero-slider">
+            <div class="slide active" style="background-image: url('./assets/image/hero1.jpg');">
+                <div class="hero-content">
+                    <h1>Crafting Elegance, One Stitch at a Time</h1>
+                    <a href="services.html" class="cta-button">Explore Our Services</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('./assets/image/hero2.jpg');">
+                <div class="hero-content">
+                    <h1>Your Vision, Our Expertise</h1>
+                    <a href="gallery.html" class="cta-button">View Our Work</a>
+                </div>
+            </div>
+            <div class="slide" style="background-image: url('./assets/image/hero3.jpg');">
+                <div class="hero-content">
+                    <h1>Unleash Your Style with Custom Designs</h1>
+                    <a href="contact.html" class="cta-button">Get in Touch</a>
+                </div>
+            </div>
+            <div class="slider-nav">
+                <button class="prev-slide">&#10094;</button>
+                <button class="next-slide">&#10095;</button>
+            </div>
+        </section>
+
+        <!-- Welcome Section -->
+        <section class="welcome">
+            <h2>Welcome to Athelpax</h2>
+            <p>We are a bespoke fashion house dedicated to creating exquisite and unique apparel for men and women. Our passion for quality craftsmanship and personalized service ensures that every piece is a perfect fit for your style and occasion.</p>
+        </section>
+
+        <!-- Services Overview -->
+        <section class="services-overview">
+            <div class="service-card">
+                <img src="assets/image/men-service.jpg" alt="Men's Wear Icon">
+                <h3>Men's Wear</h3>
+                <p>From sharp suits to traditional attire, we craft distinguished looks for the modern gentleman.</p>
+            </div>
+            <div class="service-card">
+                <img src="assets/image/women-service.jpg" alt="Women's Wear Icon">
+                <h3>Women's Wear</h3>
+                <p>Elegant dresses, formal wear, and bespoke traditional outfits designed to make a statement.</p>
+            </div>
+            <div class="service-card">
+                <img src="assets/image/custom-service.jpg" alt="Custom Design Icon">
+                <h3>Custom Designs</h3>
+                <p>Have a unique idea? We specialize in bringing your dream designs to life with precision and care.</p>
+            </div>
+        </section>
+
+        <!-- Featured Work Section -->
+        <section class="featured-work">
+            <h2>Our Featured Work</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="./assets/image/gallery-1.jpg" alt=""></div>
+                <div class="gallery-item"><img src="./assets/image/gallery-2.jpg" alt=""></div>
+                <div class="gallery-item"><img src="./assets/image/gallery-3.jpg" alt=""></div>
+                <div class="gallery-item"><img src="./assets/image/gallery-4.jpg" alt=""></div>
+            </div>
+            <a href="gallery.html" class="cta-button secondary">View Full Gallery</a>
+        </section>
+
+        <!-- Instagram Follow Section -->
+        <section class="instagram-follow">
+            <h2>Follow Our Journey</h2>
+            <a href="https://www.instagram.com/athelpax/" target="_blank" rel="noopener noreferrer" class="cta-button instagram">Follow @athelpax on Instagram</a>
+        </section>
+
+        <!-- Call to Action Section -->
+        <section class="cta-section">
+            <h2>Ready to Start Your Fashion Journey?</h2>
+            <p>Let's create something extraordinary together. Contact us for a consultation or browse our gallery for inspiration.</p>
+            <div class="cta-buttons">
+                <a href="https://wa.me/2348037938713?text=Hi%20Athelpax%2C%20I'm%20interested%20in%20your%20services" class="cta-button whatsapp">Chat on WhatsApp</a>
+                <a href="contact.html" class="cta-button">Send a Message</a>
+            </div>
+        </section>
+
+    </main>
+
+    <site-footer></site-footer>
+    <script type="module" src="main.js"></script>
 </body>
 </html>

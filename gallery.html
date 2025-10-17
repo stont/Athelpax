@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Athelpax</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <site-header></site-header>
+
+    <main>
+        <header class="page-header">
+            <h1>Our Work</h1>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="men">Men's Wear</button>
+                <button class="filter-btn" data-filter="women">Women's Wear</button>
+                <button class="filter-btn" data-filter="traditional">Traditional</button>
+            </div>
+        </header>
+
+        <section class="gallery-page">
+            <div id="gallery-grid-page" class="gallery-grid-page"> 
+                 <!-- Images will be loaded here dynamically from firestore -->
+            </div>
+        </section>
+
+        <!-- Instagram Follow Section -->
+        <section class="instagram-follow">
+            <h2>Follow Our Journey</h2>
+            <a href="https://www.instagram.com/athelpax/" target="_blank" rel="noopener noreferrer" class="cta-button instagram">Follow @athelpax on Instagram</a>
+        </section>
+
+    </main>
+
+    <site-footer></site-footer>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
