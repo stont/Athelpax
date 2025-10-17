@@ -1,5 +1,10 @@
 # Athelpax Designs - Custom Tailoring Website
 
+**Live Demo URL**: [https://athelpax.web.app](https://athelpax.web.app)
+**GitHub Repository**: [https://github.com/stont/Athelpax](https://github.com/stont/Athelpax)
+
+---
+
 This project is a modern, responsive, and dynamic website for Athelpax Designs, a custom tailoring business. It features a client-facing portfolio gallery and a secure, private admin panel for managing gallery content. The site is built with modern, framework-less HTML, CSS, and JavaScript, and it leverages the power of Firebase for its backend services.
 
 ## Features
